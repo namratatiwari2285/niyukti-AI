@@ -2,7 +2,7 @@
 
 **NIYUKTI** is a modern, AI-powered career acceleration platform built for engineering students and job seekers in India. Powered by **Google Gemini AI**, it combines an intelligent career chatbot, an instant AI ATS Resume Analyzer, interactive career roadmaps, curated DSA sheets, company-specific interview prep, job tracking, and a personalized student dashboard.
 
-🌐 **Live Demo:** [https://spontaneous-torte-e4f2be.netlify.app](https://spontaneous-torte-e4f2be.netlify.app)
+🌐 **Live Demo:** [https://niyukti-jobportal.netlify.app/](https://niyukti-jobportal.netlify.app/)
 
 ---
 
